@@ -1,20 +1,20 @@
 {
-  "name": "tensorflow_probability",
-  "package": "tensorflow-probability",
-  "version": "1.0.0",
-  "title": "مكتبة tensorflow_probability — مكتبة tensorflow_probability للغة APL للغة APL",
-  "description": "مكتبة tensorflow_probability للغة APL. كلمات عربية للغة APL تلف حزمة tensorflow_probability.",
-  "entry": "tensorflow_probability_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tensorflow-probability"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tensorflow_probability"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tensorflow_probability"
+ "name": "tensorflow_probability",
+ "package": "tensorflow-probability",
+ "version": "1.0.0",
+ "title": "مكتبة tensorflow_probability للغة APL",
+ "description": "مكتبة tensorflow_probability للغة APL. كلمات عربية للغة APL تلف حزمة tensorflow_probability.",
+ "entry": "tensorflow_probability_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tensorflow-probability"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tensorflow_probability"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tensorflow_probability"
 }
