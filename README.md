@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة tensorflow_probability للغة APL
 
 مكتبة tensorflow_probability للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tensorflow_probability`.
